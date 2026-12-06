@@ -199,6 +199,26 @@ footer a{color:var(--vinho-600)}
   footer{padding-bottom:110px}
 }
 </style>
+<style>
+/* PATCH — gutters laterais, botões alinhados e nav sem estouro */
+html{overflow-x:hidden}
+.hero,.escura,.sinais,.depo,.cta-final{width:min(1180px,calc(100% - 24px));margin-inline:auto}
+.preco{display:flex;flex-direction:column}
+.preco .btn{margin-top:auto}
+.whats-flutuante{white-space:nowrap;max-width:calc(100% - 28px)}
+.t-curto{display:none}
+.faixa{overflow-wrap:anywhere}
+@media(max-width:560px){
+  .t-full{display:none}
+  .t-curto{display:inline}
+  .brand small{display:none}
+  .brand{font-size:14px}
+  .btn-nav{font-size:12.5px;padding:9px 14px}
+  .hero h1{font-size:34px;overflow-wrap:break-word}
+  .whats-flutuante{font-size:14px;padding:13px 16px}
+  .hero,.escura,.sinais,.depo,.cta-final{border-radius:20px}
+}
+</style>
 </head>
 <body>
 
@@ -211,7 +231,7 @@ footer a{color:var(--vinho-600)}
     <a href="#sobre">Sobre</a>
     <a href="#faq">FAQ</a>
   </nav>
-  <a class="btn btn-ouro btn-nav" href="https://pay.kiwify.com.br/bkI0Si" target="_blank" rel="noopener">Quero meu diagnóstico</a>
+  <a class="btn btn-ouro btn-nav" href="https://pay.kiwify.com.br/bkI0Si" target="_blank" rel="noopener"><span class="t-full">Quero meu diagnóstico</span><span class="t-curto">Diagnóstico</span></a>
 </div></div>
 
 <header class="hero" id="top">
@@ -237,7 +257,7 @@ footer a{color:var(--vinho-600)}
       <div class="flut flut-2"><b>✦ Diagnóstico preciso</b>Leitura individual do seu campo</div>
     </div>
   </div>
-  <div class="faixa">✦ Radiestesia &nbsp;·&nbsp; Consciência energética &nbsp;·&nbsp; Clareza &nbsp;·&nbsp; Realinhamento vibracional</div>
+  <div class="faixa">✦ Radiestesia · Consciência energética · Clareza · Realinhamento vibracional</div>
 </header>
 
 <main>
